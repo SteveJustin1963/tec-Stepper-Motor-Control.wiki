@@ -49,17 +49,9 @@ from https://howtomechatronics.com/tutorials/arduino/how-to-control-stepper-moto
 
  
 
-### Iterate
-
-### Ref
+### References
 - https://en.wikipedia.org/wiki/Stepper_motor
 - https://all3dp.com/2/what-s-a-stepper-motor-driver-why-do-i-need-it/
-
-
-
-
-
-### References
 - https://en.wikipedia.org/wiki/Stepper_motor
 - https://learn.adafruit.com/all-about-stepper-motors
 - https://maker.pro/arduino/tutorial/how-to-control-a-stepper-motor
