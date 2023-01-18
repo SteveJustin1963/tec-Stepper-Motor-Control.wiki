@@ -9,13 +9,7 @@ are diverse in their uses, but some of the most common include:
 - CNC milling machines.
 - Welding equipment.
 
-My use will be to start with telescope control project in 
-- https://github.com/SteveJustin1963/tec-SCOPE as well as dc motors.
 
-Next will be the 
-- https://github.com/SteveJustin1963/tec-Plot-PCB for making PCB tracks for etching.
-
-The https://github.com/SteveJustin1963/tec-T800 will use servo motors and their control is completely different
 
 ## stepper motors types 
 - Permanent Magnet Stepper. PM steppers have rotors that are constructed with permanent magnets, which interact with the electromagnets of the stator to create rotation and torque. ...
